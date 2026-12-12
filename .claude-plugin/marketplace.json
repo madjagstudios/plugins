@@ -15,6 +15,12 @@
       "description": "MadJag Studios' internal workflow rules, hooks and skills. Installs only for accounts with access to the studio's private repository.",
       "category": "development",
       "source": { "source": "git-subdir", "url": "madjagstudios/studio-ops", "path": "plugin" }
+    },
+    {
+      "name": "madjag-design",
+      "description": "MadJag Studios' pinned, credited copies of third-party design, motion and 3D skills, turned on per repo. Installs only for accounts with access to the studio's private repository.",
+      "category": "development",
+      "source": { "source": "git-subdir", "url": "madjagstudios/studio-ops", "path": "design-plugin" }
     }
   ]
 }
